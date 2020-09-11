@@ -30,6 +30,8 @@ Introdução -
 9.1 Animação - 
 
 10. Cronograma -
+
+12/09 - Concepts
  
 18/09 - Character Design/Concepts, World Buildings, primeiro estagio de roteiro
 
