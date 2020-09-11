@@ -31,4 +31,6 @@ Introdução -
 
 10. Cronograma -
  
-18/09 - 
+18/09 - Character Design/Concepts, World Buildings, primeiro estagio de roteiro
+
+25/09 - Progresso no roteiro, Unity e Character Modeling
