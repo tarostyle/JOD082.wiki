@@ -1,9 +1,9 @@
 
 SUMÁRIO
 
-Introdução -
+Introdução - Um jogo fake 2D que terá como protagonista, a Lua
 
-1. História -
+1. História - Em um universo onde os astros são deuses, a Lua se personifica e parte para uma jornada em busca da luz própria. Motivada pelo cansaço de uma relação conturbada pelo Sol.
 
 2. Gameplay - 
 
