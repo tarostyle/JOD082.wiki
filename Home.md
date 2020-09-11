@@ -14,7 +14,11 @@ Introdução - Um jogo fake 2D que terá como protagonista, a Lua
 
 3.2 Concepts -
 
-4. Controles -
+4. Som -
+
+4.1 Sound Effects - 
+
+4.2 Musica -
 
 5. Câmera - 
 
