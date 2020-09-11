@@ -20,6 +20,8 @@ Introdução - Um jogo fake 2D que terá como protagonista, a Lua
 
 4.2 Musica -
 
+4.3 - Referencias
+
 5. Câmera - 
 
 6. Universo - 
