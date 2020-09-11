@@ -3,14 +3,12 @@ SUMÁRIO
 
 Introdução -
 
-
 1. História -
 
 2. Gameplay - 
 
 3. Personagens - 
-
- 3.1 Concept -
+3.1 Concept -
 
 4. Controles -
 
