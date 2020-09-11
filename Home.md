@@ -9,13 +9,15 @@ Introdução -
 
 3. Personagens - 
 
-3.1 Concept -
+3.1 Concepts -
 
 4. Controles -
 
 5. Câmera -
 
 6. Universo - 
+
+6.1 Concepts -
 
 7. Inimigos -
 
