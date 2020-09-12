@@ -42,6 +42,6 @@ Introdução - Um jogo fake 2D que terá como protagonista, a Lua
 
 12/09 - Concepts
  
-18/09 - Character Design/Concepts, World Buildings, primeiro estagio de roteiro
+18/09 - Character Design/Concepts, World Buildings, primeiro estagio de roteiro, unity
 
 25/09 - Progresso no roteiro, Unity e Character Modeling
