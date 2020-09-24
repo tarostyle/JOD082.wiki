@@ -26,17 +26,17 @@ Introdução - Um jogo fake 2D que terá como protagonista, a Lua
 
 6. Universo - 
 
-6.1 Concepts -
+6.1 Concepts - No projects
 
 6.2 World Building -
 
-7. Inimigos -
+7. Inimigos - Lacaios do Sol
 
 8. Interface - 
 
-9. Cutscenes -
+9. Cutscenes - 3 ou mais
 
-9.1 Animação - 
+9.1 Animação - Presente com as cutscenes
 
 10. Cronograma -
 
